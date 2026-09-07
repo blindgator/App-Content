@@ -31,6 +31,12 @@
   ],
   "apps": [
     {
+      "id": "movie-quiz-ios-app",
+      "name": "That Real Movie Quiz",
+      "description": "Out now on the App Store for $3.99. If you are a movie fan, this is the app for you. Over 20,000 movie questions across 2,000 categories, fully accessible to VoiceOver and low vision players. Play solo or take on twenty-four different computer opponents, track your stats and winnings, and see how long you can run your daily streak.",
+      "url": "https://apps.apple.com/us/app/that-real-movie-quiz/id6779421252"
+    },
+    {
       "id": "trbts-ios-app",
       "name": "That Real Blind Tech Show",
       "description": "The app you are using right now. Share this link with a friend, or leave a rating on the App Store.",
